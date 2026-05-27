@@ -1,3 +1,6 @@
+
+Sebelum
+
 Install librarynya dulu : 
 - pip install flask flask-cors gtts pygame
 - pip install pyttsx3
